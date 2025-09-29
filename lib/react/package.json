@@ -1,0 +1,10 @@
+{
+  "name": "@lib/react",
+  "exports": {
+    "./icons": "./icons/index.ts",
+    "./icons/tailwind.css": "./icons/index.css"
+  },
+  "version": "1.0.0",
+  "license": "UNLICENSED",
+  "private": true
+}
